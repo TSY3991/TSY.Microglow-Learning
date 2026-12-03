@@ -144,6 +144,11 @@ code { font-family: Consolas, "Cascadia Code", monospace; }
 :root[data-theme="dark"] .kit-mark{background:#203d40;color:#d4e2de;border-color:#526b6b}
 
 /* 2026 近代開源設計系統優化：聚焦微光暈與物理曲線 */
+.kit-catalog .kit-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 340px;
+}
+
 .kit-card {
   transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease;
 }
